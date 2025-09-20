@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SASTER</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Saster Logo" />
+      <h1>SASTER</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Tokens</a></li>
+        <li><a href="#">Charts</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+    <!-- Dark/Light Toggle -->
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to SASTER</h2>
+      <p>A Solana-inspired hub for crypto tokens and charts.</p>
+      <button id="exploreBtn" class="animated-btn">Explore Now</button>
+    </section>
+
+    <section class="content">
+      <h3>Live Token Data</h3>
+      <div id="data-container"></div>
+    </section>
+
+    <section class="charts">
+      <h3>Token Price Chart</h3>
+      <canvas id="tokenChart"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SASTER. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
